@@ -1,0 +1,1 @@
+{"uuid":"6c855f01-5131-4579-b067-db2c65d58f93","name":"Surefire suite","children":["b044378f-3ad9-4471-85b5-38e0a19ac885"],"befores":[{"name":"Setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1782015897900,"stop":1782015898714}],"afters":[],"start":1782015897879,"stop":1782015947398}
